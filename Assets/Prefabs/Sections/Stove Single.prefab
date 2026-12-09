@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5660431814935325922}
   - component: {fileID: 4017075993300719143}
   - component: {fileID: 106378312696278898}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86,7 +86,7 @@ GameObject:
   - component: {fileID: 4804085089199025815}
   - component: {fileID: 8012320207942124993}
   - component: {fileID: 3740544595952387137}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -162,7 +162,7 @@ GameObject:
   - component: {fileID: 4616811984042065272}
   - component: {fileID: 7814577133094078510}
   - component: {fileID: 1586758727990058786}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -266,7 +266,7 @@ GameObject:
   - component: {fileID: 2553496976822371928}
   - component: {fileID: 2146026615004557350}
   - component: {fileID: 5506976510960517350}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -341,7 +341,7 @@ GameObject:
   - component: {fileID: 2004265266250936078}
   - component: {fileID: 2200986932700153022}
   - component: {fileID: 2969133612175950717}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CookingStation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -397,17 +397,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CookingStation
   playerPickup: {fileID: 0}
-  cookingTime: 5
+  pans: []
   cookedPattyPrefab: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
-  timerObject: {fileID: 4713613896736545082}
-  timerFill: {fileID: 106378312696278898}
-  timerTick: {fileID: 5714953064359403816}
-  TickDelay: 0.5
-  cookingColor: {r: 1, g: 0, b: 0, a: 1}
-  readyColor: {r: 0, g: 1, b: 0, a: 1}
-  cookingAnimator: {fileID: 3571525821225136323}
-  animationRawPatty: {fileID: 4424178916291918558}
-  animationCookedPatty: {fileID: 7997307015918969590}
+  pickupButton: {fileID: 0}
 --- !u!1001 &4111088226297546997
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -416,6 +408,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2369543844309661362}
     m_Modifications:
+    - target: {fileID: 1650496477734592698, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.7
@@ -473,6 +469,10 @@ PrefabInstance:
       value: Cooked Patty
       objectReference: {fileID: 0}
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -481,11 +481,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6eb83535262103040b06e150fa85f286, type: 3}
---- !u!1 &7997307015918969590 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
-  m_PrefabInstance: {fileID: 4111088226297546997}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8679253754614791115 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
@@ -504,8 +499,16 @@ PrefabInstance:
       value: Raw Patty
       objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888361357020345936, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_LocalScale.x
@@ -573,11 +576,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
   m_PrefabInstance: {fileID: 5083301711541803974}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &4424178916291918558 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
-  m_PrefabInstance: {fileID: 5083301711541803974}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5585264195707408023
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -586,9 +584,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1401378504196186737}
     m_Modifications:
+    - target: {fileID: -6186434824166685914, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_Name
       value: Pan A
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_LocalScale.x
@@ -674,6 +680,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Stove Single
       objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5696408456186491355, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.9
@@ -749,6 +763,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -293203802875518696, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3571525821225136323}
+    - targetCorrespondingSourceObject: {fileID: -293203802875518696, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1190303222240760924}
   m_SourcePrefab: {fileID: -3199799093341109342, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
 --- !u!1 &431344189358717772 stripped
 GameObject:
@@ -798,6 +815,26 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-1190303222240760924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 431344189358717772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!4 &1401378504196186737 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7881466077556996133, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}

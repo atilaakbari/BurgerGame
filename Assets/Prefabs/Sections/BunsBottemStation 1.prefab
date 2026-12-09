@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2786701255342857040}
   - component: {fileID: 2396732941651923443}
   - component: {fileID: 4331275968307971651}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Trigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -82,7 +82,7 @@ GameObject:
   - component: {fileID: 1495781792234272427}
   - component: {fileID: 452543302187441925}
   - component: {fileID: 5816336170687683069}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4935,6 +4935,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: burger bun bottom (5)
       objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361191938603617907, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4
@@ -5012,6 +5020,14 @@ PrefabInstance:
     - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_Name
       value: burger bun bottom
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361191938603617907, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_LocalScale.x
@@ -5231,6 +5247,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BunsBottemStation 1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 1332827377191681905, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_LocalScale.x
       value: 14595.001
@@ -5246,6 +5266,14 @@ PrefabInstance:
     - target: {fileID: 1332827377191681905, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3271721590263500169, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4546523211590101795, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -5287,6 +5315,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4188886625801096311}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 650073241822285834}
   m_SourcePrefab: {fileID: 100100000, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
 --- !u!4 &3951174349946932971 stripped
 Transform:
@@ -5340,6 +5371,26 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.194613, y: 2.8574605, z: 1.7539046}
   m_Center: {x: -0.016347436, y: -0.0453651, z: 1.1787778}
+--- !u!114 &650073241822285834
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4440184811264971857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1001 &5094006546940515009
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5351,6 +5402,14 @@ PrefabInstance:
     - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_Name
       value: burger bun bottom (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361191938603617907, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_LocalScale.x
@@ -5430,6 +5489,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: burger bun bottom (1)
       objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361191938603617907, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4
@@ -5508,6 +5575,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: burger bun bottom (2)
       objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361191938603617907, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.4
@@ -5585,6 +5660,14 @@ PrefabInstance:
     - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_Name
       value: burger bun bottom (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7361191938603617907, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: e40b15676fc1a4743b81379a96a2332f, type: 3}
       propertyPath: m_LocalScale.x

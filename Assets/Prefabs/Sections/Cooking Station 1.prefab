@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2284803703612512403}
   - component: {fileID: 367767558595564755}
   - component: {fileID: 6270783023863514908}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86,7 +86,7 @@ GameObject:
   - component: {fileID: 8220724809899675802}
   - component: {fileID: 6547240498507470293}
   - component: {fileID: 3554291518681316542}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -161,7 +161,7 @@ GameObject:
   - component: {fileID: 2305409734375426212}
   - component: {fileID: 1673795059079436606}
   - component: {fileID: 2235583514749628912}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -237,7 +237,7 @@ GameObject:
   - component: {fileID: 6461349238135792768}
   - component: {fileID: 314615862075695804}
   - component: {fileID: 2884257955758483440}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -341,7 +341,7 @@ GameObject:
   - component: {fileID: 6037543071818139481}
   - component: {fileID: 4513302926634388991}
   - component: {fileID: 8600278220567363396}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -416,7 +416,7 @@ GameObject:
   - component: {fileID: 8032713005333001312}
   - component: {fileID: 7214348450105881747}
   - component: {fileID: 1028459000694983711}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -491,7 +491,7 @@ GameObject:
   - component: {fileID: 7448535321632743152}
   - component: {fileID: 1483749902610472503}
   - component: {fileID: 5424739161118848257}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartEmpty2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -566,7 +566,7 @@ GameObject:
   - component: {fileID: 8884712400583646679}
   - component: {fileID: 5699530647664865975}
   - component: {fileID: 2694218534689443173}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -642,7 +642,7 @@ GameObject:
   - component: {fileID: 7115359480204729347}
   - component: {fileID: 1071742277294559678}
   - component: {fileID: 6119872038038898219}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TriggerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -744,7 +744,7 @@ GameObject:
   - component: {fileID: 4043499317331577975}
   - component: {fileID: 548781113842299643}
   - component: {fileID: 2694451970736065509}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -819,7 +819,7 @@ GameObject:
   - component: {fileID: 8693024109649394402}
   - component: {fileID: 5158074413503294204}
   - component: {fileID: 6033176694706900802}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Arrow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -895,7 +895,7 @@ GameObject:
   - component: {fileID: 2238286990515673429}
   - component: {fileID: 5540225247761381461}
   - component: {fileID: 894515714882801572}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -999,7 +999,7 @@ GameObject:
   - component: {fileID: 8173601414492241752}
   - component: {fileID: 449040804218361077}
   - component: {fileID: 8917844138146361761}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: stove 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1092,7 +1092,7 @@ GameObject:
   - component: {fileID: 5114742885401742791}
   - component: {fileID: 5612104225592271899}
   - component: {fileID: 521687267249438491}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1196,7 +1196,7 @@ GameObject:
   - component: {fileID: 6742647306032883173}
   - component: {fileID: 5300627222585762123}
   - component: {fileID: 5239887480812056472}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1271,7 +1271,7 @@ GameObject:
   - component: {fileID: 6837668519162072010}
   - component: {fileID: 4173233304214517880}
   - component: {fileID: 3038799400939666912}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1346,7 +1346,7 @@ GameObject:
   - component: {fileID: 68630463881442729}
   - component: {fileID: 5664566546368184174}
   - component: {fileID: 2063739020249473204}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartEmpty3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1421,7 +1421,7 @@ GameObject:
   - component: {fileID: 6954556412160869008}
   - component: {fileID: 4492789970748832243}
   - component: {fileID: 5509355894719866339}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartFilled1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1496,7 +1496,7 @@ GameObject:
   - component: {fileID: 7116518712371395760}
   - component: {fileID: 7188411854129438477}
   - component: {fileID: 3242752791979859927}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1571,7 +1571,7 @@ GameObject:
   - component: {fileID: 6148794186605288149}
   - component: {fileID: 4203506092920867136}
   - component: {fileID: 4982776742679922063}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartFilled3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1647,7 +1647,7 @@ GameObject:
   - component: {fileID: 4843819691020643481}
   - component: {fileID: 136411156362542457}
   - component: {fileID: 5836482158582054971}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StarsCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1754,7 +1754,7 @@ GameObject:
   - component: {fileID: 9191649631481732584}
   - component: {fileID: 5499792443323016928}
   - component: {fileID: 1137943147394411407}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1829,7 +1829,7 @@ GameObject:
   - component: {fileID: 8659390493771685427}
   - component: {fileID: 946870635016415772}
   - component: {fileID: 8286061133690183321}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1905,7 +1905,7 @@ GameObject:
   - component: {fileID: 964469710124849442}
   - component: {fileID: 2428600319369575452}
   - component: {fileID: 8215702592900034142}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CookingStation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2024,7 +2024,7 @@ GameObject:
   - component: {fileID: 1397938366413634007}
   - component: {fileID: 3240781330966980893}
   - component: {fileID: 1948851125563445426}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartEmpty1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2099,7 +2099,7 @@ GameObject:
   - component: {fileID: 7902686740508520184}
   - component: {fileID: 816712070532296952}
   - component: {fileID: 4403883269781913909}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TriggerImage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2175,7 +2175,7 @@ GameObject:
   - component: {fileID: 3093162726661521859}
   - component: {fileID: 4145212965385217436}
   - component: {fileID: 1330485464692716399}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2279,7 +2279,7 @@ GameObject:
   - component: {fileID: 7450567854399507463}
   - component: {fileID: 7320362391674007078}
   - component: {fileID: 2606258531559290789}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2355,7 +2355,7 @@ GameObject:
   - component: {fileID: 1177237307820015123}
   - component: {fileID: 787254259335602334}
   - component: {fileID: 5256070571547438397}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2459,7 +2459,7 @@ GameObject:
   - component: {fileID: 8996591064100799108}
   - component: {fileID: 444189959422595821}
   - component: {fileID: 443179120332764653}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2534,7 +2534,7 @@ GameObject:
   - component: {fileID: 549268434427425484}
   - component: {fileID: 542759290600625110}
   - component: {fileID: 472045115902734151}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2609,7 +2609,7 @@ GameObject:
   - component: {fileID: 4251506180381627844}
   - component: {fileID: 6267110819601402538}
   - component: {fileID: 4824451530139840756}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2684,7 +2684,7 @@ GameObject:
   - component: {fileID: 5240082089869905973}
   - component: {fileID: 2348571028385013566}
   - component: {fileID: 4074241319617046392}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: stove 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2776,7 +2776,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4530875837007770663}
   - component: {fileID: 3463005801347433746}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: UpgradeIndicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2828,7 +2828,7 @@ GameObject:
   - component: {fileID: 7854753072606286963}
   - component: {fileID: 7843527116660294834}
   - component: {fileID: 8524502595128928196}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartFilled2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2903,7 +2903,7 @@ GameObject:
   - component: {fileID: 7842422367834692748}
   - component: {fileID: 961649651816396794}
   - component: {fileID: 2701733064888351479}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2978,7 +2978,7 @@ GameObject:
   - component: {fileID: 2485743601477229757}
   - component: {fileID: 2626061364098486242}
   - component: {fileID: 8558672026595974477}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3053,7 +3053,7 @@ GameObject:
   - component: {fileID: 4684112240846352131}
   - component: {fileID: 5931811445714655051}
   - component: {fileID: 4313082103954233757}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3128,7 +3128,7 @@ GameObject:
   - component: {fileID: 9109273624753174345}
   - component: {fileID: 6218223734867688489}
   - component: {fileID: 4130302280822584662}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: stove 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3220,7 +3220,7 @@ GameObject:
   - component: {fileID: 8515826641288723000}
   - component: {fileID: 581479002980560371}
   - component: {fileID: 1005059312910862370}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: ArrowCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3323,7 +3323,7 @@ GameObject:
   - component: {fileID: 57292695682954090}
   - component: {fileID: 7630275058914696422}
   - component: {fileID: 7344869709737272482}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3427,7 +3427,7 @@ GameObject:
   - component: {fileID: 8992399575613310183}
   - component: {fileID: 6680280495218153644}
   - component: {fileID: 6503199530601139991}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3503,7 +3503,7 @@ GameObject:
   - component: {fileID: 2615134194177233016}
   - component: {fileID: 1723802125417743795}
   - component: {fileID: 1637916953201927413}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3607,7 +3607,7 @@ GameObject:
   - component: {fileID: 8063820105758975711}
   - component: {fileID: 1296944138220805123}
   - component: {fileID: 5828870773856884619}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3680,7 +3680,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7391391168117259788}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Stoves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3718,8 +3718,16 @@ PrefabInstance:
       value: Raw Patty
       objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888361357020345936, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_LocalScale.x
@@ -3800,6 +3808,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1215090807008941791}
     m_Modifications:
+    - target: {fileID: 1650496477734592698, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.0069999998
@@ -3855,6 +3867,10 @@ PrefabInstance:
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_Name
       value: Cooked Patty
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_IsActive
@@ -3883,6 +3899,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7537712909242844358}
     m_Modifications:
+    - target: {fileID: 1650496477734592698, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.0069999998
@@ -3940,6 +3960,10 @@ PrefabInstance:
       value: Cooked Patty
       objectReference: {fileID: 0}
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -3966,9 +3990,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8173601414492241752}
     m_Modifications:
+    - target: {fileID: -6186434824166685914, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_Name
       value: Pan 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_LocalScale.x
@@ -4123,6 +4155,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cooking Station 1
       objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 5696408456186491355, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
       propertyPath: m_Name
       value: stove 1
@@ -4216,6 +4252,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -293203802875518696, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4566600542821194858}
+    - targetCorrespondingSourceObject: {fileID: -293203802875518696, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1006448507589287386}
   m_SourcePrefab: {fileID: -3199799093341109342, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
 --- !u!1 &7267585024697441366 stripped
 GameObject:
@@ -4243,6 +4282,26 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.9819009, y: 1.1661202, z: 2.0635977}
   m_Center: {x: -0.0038092667, y: 0.6283178, z: 0.030158097}
+--- !u!114 &-1006448507589287386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7267585024697441366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!4 &8238602148327638379 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7881466077556996133, guid: b8a67308968aaaa4d85b39e84044466d, type: 3}
@@ -4256,6 +4315,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8119713622496248120}
     m_Modifications:
+    - target: {fileID: 1650496477734592698, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.0069999998
@@ -4313,6 +4376,10 @@ PrefabInstance:
       value: Cooked Patty
       objectReference: {fileID: 0}
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -4339,9 +4406,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5240082089869905973}
     m_Modifications:
+    - target: {fileID: -6186434824166685914, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_Name
       value: Pan 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_LocalScale.x
@@ -4497,8 +4572,16 @@ PrefabInstance:
       value: Raw Patty
       objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888361357020345936, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_LocalScale.x
@@ -4584,8 +4667,16 @@ PrefabInstance:
       value: Raw Patty
       objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888361357020345936, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_LocalScale.x
@@ -4666,9 +4757,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5240082089869905973}
     m_Modifications:
+    - target: {fileID: -6186434824166685914, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_Name
       value: Pan 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_LocalScale.x
@@ -4819,9 +4918,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8173601414492241752}
     m_Modifications:
+    - target: {fileID: -6186434824166685914, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_Name
       value: Pan 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_LocalScale.x
@@ -4972,9 +5079,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5240082089869905973}
     m_Modifications:
+    - target: {fileID: -6186434824166685914, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_Name
       value: Pan 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_LocalScale.x
@@ -5130,8 +5245,16 @@ PrefabInstance:
       value: Raw Patty
       objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888361357020345936, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_LocalScale.x
@@ -5217,8 +5340,16 @@ PrefabInstance:
       value: Raw Patty
       objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888361357020345936, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_LocalScale.x
@@ -5304,8 +5435,16 @@ PrefabInstance:
       value: Raw Patty
       objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888361357020345936, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 291ad184795cc3e4ca530d9de2eeb162, type: 3}
       propertyPath: m_LocalScale.x
@@ -5386,6 +5525,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 283208805436617528}
     m_Modifications:
+    - target: {fileID: 1650496477734592698, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.0069999998
@@ -5443,6 +5586,10 @@ PrefabInstance:
       value: Cooked Patty
       objectReference: {fileID: 0}
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -5469,9 +5616,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9109273624753174345}
     m_Modifications:
+    - target: {fileID: -6186434824166685914, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_Name
       value: Pan 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: 84142f67b0359b5448c5af192402b4da, type: 3}
       propertyPath: m_LocalScale.x
@@ -5622,6 +5777,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3719958209882998722}
     m_Modifications:
+    - target: {fileID: 1650496477734592698, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.0069999998
@@ -5677,6 +5836,10 @@ PrefabInstance:
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_Name
       value: Cooked Patty
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_IsActive
@@ -5705,6 +5868,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6187284164468879146}
     m_Modifications:
+    - target: {fileID: 1650496477734592698, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 4719600592665424702, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.0069999998
@@ -5760,6 +5927,10 @@ PrefabInstance:
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_Name
       value: Cooked Patty
+      objectReference: {fileID: 0}
+    - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6337022802076854787, guid: 6eb83535262103040b06e150fa85f286, type: 3}
       propertyPath: m_IsActive

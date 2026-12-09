@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3171886872025778183}
   - component: {fileID: 8103537368611102932}
   - component: {fileID: 9177002028524988806}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Computer_case_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -100,7 +100,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6814444735479159267}
   - component: {fileID: 7151352157575187780}
-  m_Layer: 0
+  - component: {fileID: -3691417509784297523}
+  m_Layer: 6
   m_Name: PlayerUpgradeStation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -146,6 +147,26 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 189.32385, y: 118.24744, z: 141.50522}
   m_Center: {x: 1.1402845, y: 59.62871, z: 65.4311}
+--- !u!114 &-3691417509784297523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 135954197552208156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &141241562217279305
 GameObject:
   m_ObjectHideFlags: 0
@@ -155,7 +176,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9140170241861857828}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube.000
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -187,7 +208,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7763683412467149197}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mouse_cord
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -219,7 +240,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8517395355952099210}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: RootNode
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -272,7 +293,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6350842325435838752}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -306,7 +327,7 @@ GameObject:
   - component: {fileID: 4716512783879830027}
   - component: {fileID: 9195976145259638682}
   - component: {fileID: 1363264363916116448}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CD_case_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -396,7 +417,7 @@ GameObject:
   - component: {fileID: 1950841923344505794}
   - component: {fileID: 2700754691994799277}
   - component: {fileID: 6449677497495822425}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Stickman
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -486,7 +507,7 @@ GameObject:
   - component: {fileID: 6146559085231277194}
   - component: {fileID: 972744614736213961}
   - component: {fileID: 7873248153687353262}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Pen_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -576,7 +597,7 @@ GameObject:
   - component: {fileID: 2651405864172573894}
   - component: {fileID: 3463398142197586590}
   - component: {fileID: 5308996541546275213}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerUpgradeStation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -663,7 +684,7 @@ GameObject:
   - component: {fileID: 4166248216312641363}
   - component: {fileID: 4505396884686642791}
   - component: {fileID: 4354008022161913000}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Floppy_disk_FloppyDisk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -753,7 +774,7 @@ GameObject:
   - component: {fileID: 1127680263318586358}
   - component: {fileID: 1965621050441256474}
   - component: {fileID: 8834591814483063047}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Paper_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -843,7 +864,7 @@ GameObject:
   - component: {fileID: 7233730458015761308}
   - component: {fileID: 6436380925793396355}
   - component: {fileID: 2481107168409182275}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TriggerImage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -918,7 +939,7 @@ GameObject:
   - component: {fileID: 4334269207699595532}
   - component: {fileID: 6347495913947087759}
   - component: {fileID: 3386126471874261796}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mouse_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1008,7 +1029,7 @@ GameObject:
   - component: {fileID: 8205316654382688606}
   - component: {fileID: 2014914685784291354}
   - component: {fileID: 2853226956643000475}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Office_desk_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1098,7 +1119,7 @@ GameObject:
   - component: {fileID: 429877700438750939}
   - component: {fileID: 4064219930258730344}
   - component: {fileID: 8160029231554981035}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Keyboard_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1188,7 +1209,7 @@ GameObject:
   - component: {fileID: 8836045980983352992}
   - component: {fileID: 6555607072549594285}
   - component: {fileID: 2793685351016584195}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CD_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1278,7 +1299,7 @@ GameObject:
   - component: {fileID: 7709861266505095158}
   - component: {fileID: 7340848504214507336}
   - component: {fileID: 3686717984456693422}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Speakers_cable_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1368,7 +1389,7 @@ GameObject:
   - component: {fileID: 2300435479806473011}
   - component: {fileID: 7779615009801951336}
   - component: {fileID: 8672840248938837169}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mouse_cord_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1456,7 +1477,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1620961791487529803}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Paper2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1488,7 +1509,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 433880080225359710}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: KeyboardCable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1520,7 +1541,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4960757349551917703}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Phone_stand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1554,7 +1575,7 @@ GameObject:
   - component: {fileID: 1685787213555002120}
   - component: {fileID: 843200229898705189}
   - component: {fileID: 7170207066090885030}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mousepad_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1642,7 +1663,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 119244938179972927}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Monitor_cable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1674,7 +1695,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5249959327605492658}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Models
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1711,7 +1732,7 @@ GameObject:
   - component: {fileID: 6882503803349391978}
   - component: {fileID: 8687998343719769570}
   - component: {fileID: 3481451250138774206}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Computer_monitor.001_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1799,7 +1820,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 703035758354056282}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mousepad
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1833,7 +1854,7 @@ GameObject:
   - component: {fileID: 249111436933082556}
   - component: {fileID: 7813366233764647464}
   - component: {fileID: 8749474344073034608}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: KeyboardCable_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1923,7 +1944,7 @@ GameObject:
   - component: {fileID: 7564669489201682392}
   - component: {fileID: 2265213854165900470}
   - component: {fileID: 21121399612554344}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cube.000_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2011,7 +2032,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 485471628744422193}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Phonehandle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2045,7 +2066,7 @@ GameObject:
   - component: {fileID: 7325031201919777877}
   - component: {fileID: 8098442756156822785}
   - component: {fileID: 5119423924991685868}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Drawers_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2135,7 +2156,7 @@ GameObject:
   - component: {fileID: 8691214114787101002}
   - component: {fileID: 7687505677978972234}
   - component: {fileID: 1591957667528355170}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Phonehandle_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2226,7 +2247,7 @@ GameObject:
   - component: {fileID: 8337257953753745783}
   - component: {fileID: 4069833170237238720}
   - component: {fileID: 7375541378383517088}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TriggerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2326,7 +2347,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 406491250902042136}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SpeakerR
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2358,7 +2379,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3669090817826459349}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Speakers_cable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2390,7 +2411,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6557016089762437945}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Computer_case
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2424,7 +2445,7 @@ GameObject:
   - component: {fileID: 6804429123457067175}
   - component: {fileID: 2295369076228191859}
   - component: {fileID: 4770402827955241034}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Phone_stand_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2514,7 +2535,7 @@ GameObject:
   - component: {fileID: 2455424598473916224}
   - component: {fileID: 3570005842913454473}
   - component: {fileID: 7248309981871075272}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Shoes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2602,7 +2623,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4787851840495332240}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Keyboard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2634,7 +2655,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2838725869651274931}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Computer_monitor.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2668,7 +2689,7 @@ GameObject:
   - component: {fileID: 9005289235682511675}
   - component: {fileID: 9141980650095845734}
   - component: {fileID: 2306747734692315100}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SpeakerR_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2756,7 +2777,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 76423802389762256}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Office_desk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2788,7 +2809,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6248960624887857822}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Pen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2820,7 +2841,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1526377698226531347}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Floppy_disk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2852,7 +2873,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3779554138579047064}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Mouse
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2884,7 +2905,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7092350530673749914}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CD_case
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2918,7 +2939,7 @@ GameObject:
   - component: {fileID: 9042188534607257308}
   - component: {fileID: 1815445235041022029}
   - component: {fileID: 1571971168285982537}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Paper2_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3006,7 +3027,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6017962887720234832}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SpeakerL
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3038,7 +3059,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2639550372822801591}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Drawers
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3072,7 +3093,7 @@ GameObject:
   - component: {fileID: 8361047470941354493}
   - component: {fileID: 3427113903587558547}
   - component: {fileID: 2761552678163939010}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SpeakerL_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3162,7 +3183,7 @@ GameObject:
   - component: {fileID: 387921873003516381}
   - component: {fileID: 6480747225046701741}
   - component: {fileID: 5556413220543040198}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Suit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3250,7 +3271,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6572835120902062417}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Paper
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3284,7 +3305,7 @@ GameObject:
   - component: {fileID: 7067193891092469839}
   - component: {fileID: 1118353895052475433}
   - component: {fileID: 6133184337167449095}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Monitor_cable_ComputerDesk_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3372,7 +3393,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 400759116120810737}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: LowPolyComputerDesk.fbx
   m_TagString: Untagged
   m_Icon: {fileID: 0}

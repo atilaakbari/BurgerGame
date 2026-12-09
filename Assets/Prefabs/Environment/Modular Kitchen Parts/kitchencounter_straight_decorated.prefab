@@ -12,7 +12,8 @@ GameObject:
   - component: {fileID: 1410301075595100142}
   - component: {fileID: 1542109509087419326}
   - component: {fileID: 1535812020088315054}
-  m_Layer: 0
+  - component: {fileID: 9093855372627010004}
+  m_Layer: 6
   m_Name: kitchencounter_straight_decorated
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -112,3 +113,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.019999998, y: 0.019137543, z: 0.020419028}
   m_Center: {x: 0, y: 0.009568771, z: 0.00020951497}
+--- !u!114 &9093855372627010004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8695247245847076561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 0
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff

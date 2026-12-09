@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6689459164334043335}
   - component: {fileID: 6101665374535078714}
   - component: {fileID: 8218823123737095195}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: menu
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -99,7 +99,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5916923636924321951}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Menu
   m_TagString: Untagged
   m_Icon: {fileID: 0}

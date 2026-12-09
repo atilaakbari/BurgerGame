@@ -9,7 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6901525147438055364}
-  m_Layer: 0
+  - component: {fileID: 5269035591635851412}
+  m_Layer: 3
   m_Name: Floor Kitchen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32,6 +33,26 @@ Transform:
   - {fileID: 7483200351292190322}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5269035591635851412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546804823962537098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &7671561642300939507
 GameObject:
   m_ObjectHideFlags: 0
@@ -43,7 +64,7 @@ GameObject:
   - component: {fileID: 7483200351292190322}
   - component: {fileID: 4401834770452762035}
   - component: {fileID: 8531906780767659587}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: floor_kitchen
   m_TagString: Untagged
   m_Icon: {fileID: 0}

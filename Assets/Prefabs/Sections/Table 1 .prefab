@@ -10,7 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4349257644820175450}
   - component: {fileID: 699905937132042943}
-  m_Layer: 0
+  - component: {fileID: -2851256611869666303}
+  m_Layer: 6
   m_Name: 'Table 1 '
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57,6 +58,26 @@ MonoBehaviour:
   waitPosition: {fileID: 6802974186349203490}
   trayPoint: {fileID: 1166695811026225975}
   moneyPoint: {fileID: 6518571878948653276}
+--- !u!114 &-2851256611869666303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 115574309514119943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &538806075075130943
 GameObject:
   m_ObjectHideFlags: 0
@@ -66,7 +87,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5990943729226352729}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TablePoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -97,7 +118,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2247829630178007842}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SeatPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -128,7 +149,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6802974186349203490}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: WaitPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -159,7 +180,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1166695811026225975}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TrayPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -190,7 +211,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6518571878948653276}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MoneyPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -223,6 +244,14 @@ PrefabInstance:
     - target: {fileID: -293203802875518696, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
       propertyPath: m_Name
       value: Chair
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5747446160895829834, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -264,6 +293,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8159753854373840733, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fd3fe4f307d7af143baea7c38772cef1, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -285,6 +318,14 @@ PrefabInstance:
     - target: {fileID: -293203802875518696, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
       propertyPath: m_Name
       value: Chair (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: -293203802875518696, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5747446160895829834, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7881466077556996133, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -326,6 +367,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8159753854373840733, guid: ed017f5fe84dd224fb96252a5013a13a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fd3fe4f307d7af143baea7c38772cef1, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -344,10 +389,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4349257644820175450}
     m_Modifications:
+    - target: {fileID: -6217512168103235277, guid: 6d701f6242c7d6945b74dc4d60d46b3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -5803482471281926684, guid: 6d701f6242c7d6945b74dc4d60d46b3d, type: 3}
       propertyPath: m_Name
       value: Table Round A Small 2
       objectReference: {fileID: 0}
+    - target: {fileID: -5803482471281926684, guid: 6d701f6242c7d6945b74dc4d60d46b3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -1067351198520527068, guid: 6d701f6242c7d6945b74dc4d60d46b3d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fd3fe4f307d7af143baea7c38772cef1, type: 2}
     - target: {fileID: 8376834574582868249, guid: 6d701f6242c7d6945b74dc4d60d46b3d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.04693

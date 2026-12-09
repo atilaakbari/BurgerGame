@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1310650284862014693}
   - component: {fileID: 5041890376819513207}
   - component: {fileID: 4216192677777446783}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: kitchentable_B_large
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121,7 +121,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3070849648669629566}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Kitchen Table  (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}

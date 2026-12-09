@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2080140929740506501}
   - component: {fileID: 186484334552781455}
   - component: {fileID: 5200369026796063678}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4863,7 +4863,7 @@ GameObject:
   - component: {fileID: 1551132255822187575}
   - component: {fileID: 4920927369038225751}
   - component: {fileID: 1546730648214945529}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Trigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5003,6 +5003,10 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -7831332287129352278, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -7003200261920829548, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_LocalScale.x
       value: 14595.001
@@ -5018,6 +5022,10 @@ PrefabInstance:
     - target: {fileID: -7003200261920829548, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -6017890134097910727, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: -5256683953569001547, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_LocalScale.x
@@ -5066,6 +5074,10 @@ PrefabInstance:
     - target: {fileID: -4034004216757201132, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -3995469453230463162, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: -2760123081447543896, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -5075,6 +5087,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BunsTopStation 1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 1332827377191681905, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_LocalScale.x
       value: 14595.001
@@ -5090,6 +5106,26 @@ PrefabInstance:
     - target: {fileID: 1332827377191681905, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3271721590263500169, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3445842353175992753, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4546523211590101795, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4906384332867129742, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5818961989221414408, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5107,6 +5143,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6573570238966147804}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -3326450102497531408}
   m_SourcePrefab: {fileID: 100100000, guid: bff0b03e52138504b9da8a0e75e9d57f, type: 3}
 --- !u!4 &6243235114162809188 stripped
 Transform:
@@ -5160,3 +5199,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.194613, y: 2.8574605, z: 1.7539046}
   m_Center: {x: -0.016347436, y: -0.0453651, z: 1.1787778}
+--- !u!114 &-3326450102497531408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6768837597115134942}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff

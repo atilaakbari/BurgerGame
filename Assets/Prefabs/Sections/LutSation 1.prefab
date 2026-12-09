@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2388285511850331618}
   - component: {fileID: 8574206941209652407}
   - component: {fileID: 8608555205472672328}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Trigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119,6 +119,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8391222552659086748, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -6337019318963536690, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: -5967309422615202265, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -4683669308469848369, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -126,6 +138,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
       propertyPath: m_Name
       value: LutSation 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -137,6 +153,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3460631922684362962}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -8583653240627355008}
   m_SourcePrefab: {fileID: 100100000, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
 --- !u!4 &2326906701069503557 stripped
 Transform:
@@ -169,3 +188,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 3.7575836, y: 1.8571949, z: 1.8582878}
   m_Center: {x: 0.98132396, y: 0.9086268, z: 0.056081057}
+--- !u!114 &-8583653240627355008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3098764600444262143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff

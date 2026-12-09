@@ -8,6 +8,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Animator animator;
     [SerializeField] private PlayerPickup playerPickup;
 
+    [Header("Camera (برای هم‌جهت شدن حرکت با چرخش دوربین)")]
+    [SerializeField] private Transform cameraTransform;
+
     [Header("Movement")]
     [SerializeField] public float playerSpeed = 5f;
     [SerializeField] public float playerCarrySpeed = 3f;
@@ -30,6 +33,9 @@ public class PlayerController : MonoBehaviour
             rigidbody.interpolation = RigidbodyInterpolation.Interpolate;
             rigidbody.constraints = RigidbodyConstraints.FreezeRotation;
         }
+
+        if (cameraTransform == null && Camera.main != null)
+            cameraTransform = Camera.main.transform;
     }
 
     private void FixedUpdate()
@@ -43,10 +49,24 @@ public class PlayerController : MonoBehaviour
 
         if (joystickAmount > 0.15f)
         {
+            // ورودی جویستیک در فضای دوربین (فقط Y)
             Vector3 direction = new Vector3(x, 0f, z);
             float inverse = 1f / joystickAmount;
             direction.x *= inverse;
             direction.z *= inverse;
+
+            if (cameraTransform != null)
+            {
+                Vector3 camForward = cameraTransform.forward;
+                Vector3 camRight = cameraTransform.right;
+                camForward.y = 0f;
+                camRight.y = 0f;
+                camForward.Normalize();
+                camRight.Normalize();
+
+                direction = camRight * direction.x + camForward * direction.z;
+                direction.Normalize();
+            }
 
             float currentSpeed = isCarrying ? playerCarrySpeed : playerSpeed;
             float yVelocity = rigidbody.linearVelocity.y;

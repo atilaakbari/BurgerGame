@@ -12,7 +12,8 @@ GameObject:
   - component: {fileID: 1346147782680903372}
   - component: {fileID: 1433480792608407327}
   - component: {fileID: 4319087984504561371}
-  m_Layer: 0
+  - component: {fileID: -6772774289046832029}
+  m_Layer: 6
   m_Name: wall_window_open
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.000000081460335, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -25.42, y: -0.060000002, z: 7.19}
-  m_LocalScale: {x: 80, y: 80, z: 80}
+  m_LocalScale: {x: 60, y: 60, z: 60}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -110,5 +111,25 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.040000003, y: 0.04, z: 0.0050000064}
-  m_Center: {x: 0.0000000037252903, y: 0.02, z: -0.0000000030267986}
+  m_Size: {x: 0.040000003, y: 0.040000003, z: 0.011283162}
+  m_Center: {x: 0.000000003973643, y: 0.020000001, z: 0.000091604146}
+--- !u!114 &-6772774289046832029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890317532193754251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 0
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 835505309760216313}
   - component: {fileID: 4423454468018536218}
   - component: {fileID: 4573250397384716802}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SodaStation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -80,7 +80,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9055626442622799893}
-  m_Layer: 0
+  - component: {fileID: -7145260996178348066}
+  m_Layer: 6
   m_Name: SodaStation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104,6 +105,26 @@ Transform:
   - {fileID: 1371784984968482285}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-7145260996178348066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3381581501443416427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1001 &824785256619219577
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -155,6 +176,10 @@ PrefabInstance:
     - target: {fileID: -2343198878577800713, guid: c637331e862b8af4ca12a9fb66670d90, type: 3}
       propertyPath: m_Name
       value: soda machine  2
+      objectReference: {fileID: 0}
+    - target: {fileID: -2343198878577800713, guid: c637331e862b8af4ca12a9fb66670d90, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: -5691687217683636271}
   - component: {fileID: 1090724203789518950}
   - component: {fileID: -1931479847165247435}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: chair_stool
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -66,7 +66,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6222366545819107388, guid: fc78d8cef3b1f9949a9242c58fab564a, type: 3}
+  - {fileID: 2100000, guid: fd3fe4f307d7af143baea7c38772cef1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -99,7 +99,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7881466077556996133}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Chair Stool
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -131,7 +131,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5887470604618069931}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Chair Stool (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -164,7 +164,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1309564160926017003}
   - component: {fileID: 3567666813197057808}
-  m_Layer: 0
+  - component: {fileID: 7796404684153770740}
+  m_Layer: 6
   m_Name: Table 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -211,6 +212,26 @@ MonoBehaviour:
   waitPosition: {fileID: 3832172507853573526}
   trayPoint: {fileID: 3663336691353674174}
   moneyPoint: {fileID: 8486275850022749819}
+--- !u!114 &7796404684153770740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 542977303554750070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &2560454131705413309
 GameObject:
   m_ObjectHideFlags: 0
@@ -222,7 +243,7 @@ GameObject:
   - component: {fileID: 8450951922792563667}
   - component: {fileID: 5539518719806587738}
   - component: {fileID: 6611792795699262516}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: chair_stool
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -277,7 +298,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6222366545819107388, guid: fc78d8cef3b1f9949a9242c58fab564a, type: 3}
+  - {fileID: 2100000, guid: fd3fe4f307d7af143baea7c38772cef1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -310,7 +331,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3360948197992004674}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SeatPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -341,7 +362,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3832172507853573526}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: WaitPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -372,7 +393,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3663336691353674174}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TrayPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -403,7 +424,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8486275850022749819}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MoneyPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -436,7 +457,7 @@ GameObject:
   - component: {fileID: 7033434304648187028}
   - component: {fileID: 4787832800620146938}
   - component: {fileID: 3479175120391384172}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: table_round_A_small_decorated
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -491,7 +512,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6222366545819107388, guid: 6d701f6242c7d6945b74dc4d60d46b3d, type: 3}
+  - {fileID: 2100000, guid: fd3fe4f307d7af143baea7c38772cef1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -525,7 +546,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3835092443438412369}
   - component: {fileID: 971025425246846362}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Table Round A Small 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -580,7 +601,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7887037695846329471}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TablePoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}

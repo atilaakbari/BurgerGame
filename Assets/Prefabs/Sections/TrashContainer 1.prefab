@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8145202905438752591}
   - component: {fileID: 8903193822591948395}
   - component: {fileID: 8586265812096037022}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Trigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -149,6 +149,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TrashContainer 1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ca30eee194add0e47a4020df49ad4f3d, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -159,6 +163,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ca30eee194add0e47a4020df49ad4f3d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2331422440530762228}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ca30eee194add0e47a4020df49ad4f3d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 272136326575297213}
   m_SourcePrefab: {fileID: 100100000, guid: ca30eee194add0e47a4020df49ad4f3d, type: 3}
 --- !u!4 &1324330155400322508 stripped
 Transform:
@@ -191,3 +198,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.04166559, y: 0.022108283, z: 0.03464496}
   m_Center: {x: 0, y: 0.0000000021475528, z: 0.016635852}
+--- !u!114 &272136326575297213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1813587181982779254}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff

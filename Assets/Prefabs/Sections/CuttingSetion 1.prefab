@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8727495599636504101}
   - component: {fileID: 9215574850708427784}
   - component: {fileID: 3899405915424390851}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: kitchencounter_straight_decorated
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 408519523421605450}
   - component: {fileID: 172243835179158825}
   - component: {fileID: 6718340193643559484}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -204,7 +204,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 736524813179753440}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Knife 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -239,7 +239,7 @@ GameObject:
   - component: {fileID: 7209258693633485181}
   - component: {fileID: 2668567666187343347}
   - component: {fileID: 1898084414832906275}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Knife
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -351,7 +351,7 @@ GameObject:
   - component: {fileID: 7315831799193582677}
   - component: {fileID: 3604029365297090421}
   - component: {fileID: 267119727884138957}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartFilled2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -426,7 +426,7 @@ GameObject:
   - component: {fileID: 7259946992448216685}
   - component: {fileID: 4042279517089748958}
   - component: {fileID: 3045013657706173722}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -499,7 +499,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7529479675344995457}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CuttingPoint 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -531,7 +531,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2723210394243567289}
   - component: {fileID: 8840508632921220911}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CutStation1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -591,7 +591,7 @@ GameObject:
   - component: {fileID: 7529959592105539608}
   - component: {fileID: 617138078705974549}
   - component: {fileID: 7257334884884130}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StarsCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -697,7 +697,7 @@ GameObject:
   - component: {fileID: 9215662917350369596}
   - component: {fileID: 8359296717750773641}
   - component: {fileID: 5055688471545696279}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: kitchencounter_straight_decorated.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -809,7 +809,7 @@ GameObject:
   - component: {fileID: 6687322130506539464}
   - component: {fileID: 2549661051998672320}
   - component: {fileID: 8882256762411241206}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -913,7 +913,7 @@ GameObject:
   - component: {fileID: 1444304640854523362}
   - component: {fileID: 7793682894905624991}
   - component: {fileID: 1710991566002928955}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -988,7 +988,7 @@ GameObject:
   - component: {fileID: 3387906160170812742}
   - component: {fileID: 4437933551026353483}
   - component: {fileID: 2987098868947491983}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ItemsOnTable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1077,7 +1077,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6707099794817014094}
   - component: {fileID: 4674851936970344887}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: UpgradeIndicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1129,7 +1129,7 @@ GameObject:
   - component: {fileID: 2130507425067344218}
   - component: {fileID: 6165654502164210497}
   - component: {fileID: 6657657197675525973}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1204,7 +1204,7 @@ GameObject:
   - component: {fileID: 1332312147373266759}
   - component: {fileID: 7098672118397261586}
   - component: {fileID: 1304587484509064012}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1280,7 +1280,7 @@ GameObject:
   - component: {fileID: 6201519127972576535}
   - component: {fileID: 2750461389245082798}
   - component: {fileID: 5611697617338723630}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: ArrowCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1382,7 +1382,7 @@ GameObject:
   - component: {fileID: 1059670113185171278}
   - component: {fileID: 3434275815521809724}
   - component: {fileID: 4024270411756785500}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartEmpty1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1458,7 +1458,7 @@ GameObject:
   - component: {fileID: 652655606270372028}
   - component: {fileID: 455650358944190901}
   - component: {fileID: 7607953218066986976}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Knife.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1571,7 +1571,7 @@ GameObject:
   - component: {fileID: 4640411319650936272}
   - component: {fileID: 4988143643335665849}
   - component: {fileID: 3425043009807083431}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: kitchencounter_straight_decorated.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1680,7 +1680,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8175110453120653085}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CuttingPoint 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1711,7 +1711,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 138636901134094274}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Knife 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1745,7 +1745,7 @@ GameObject:
   - component: {fileID: 444103459799764360}
   - component: {fileID: 1244467134305753774}
   - component: {fileID: 3043720294793392377}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1820,7 +1820,7 @@ GameObject:
   - component: {fileID: 2077375825969894631}
   - component: {fileID: 7986202509217901262}
   - component: {fileID: 3187524797932333542}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Arrow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1895,7 +1895,7 @@ GameObject:
   - component: {fileID: 2800638940690792187}
   - component: {fileID: 1770375700040811571}
   - component: {fileID: 8578612299119412627}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1971,7 +1971,7 @@ GameObject:
   - component: {fileID: 7813304013047976590}
   - component: {fileID: 7312256012713277277}
   - component: {fileID: 8606906908726169917}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CuttingStation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2116,7 +2116,7 @@ GameObject:
   - component: {fileID: 5090655098692820076}
   - component: {fileID: 6068411837072649313}
   - component: {fileID: 4671833687587620261}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ItemsOnTable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2207,7 +2207,7 @@ GameObject:
   - component: {fileID: 3010635350817504506}
   - component: {fileID: 3213480322233414035}
   - component: {fileID: 6593818503154941470}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: kitchencounter_straight_decorated.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2316,7 +2316,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1333555189756845251}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CuttingPoint 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2349,7 +2349,7 @@ GameObject:
   - component: {fileID: 4762834130822248491}
   - component: {fileID: 6297030815926855408}
   - component: {fileID: 9150327375925544144}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TriggerImage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2424,7 +2424,7 @@ GameObject:
   - component: {fileID: 2722307313508212966}
   - component: {fileID: 7622135371711505050}
   - component: {fileID: 374821468799659955}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2499,7 +2499,7 @@ GameObject:
   - component: {fileID: 2030408726544241420}
   - component: {fileID: 2014127801955249619}
   - component: {fileID: 8120793273883130589}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartEmpty2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2575,7 +2575,7 @@ GameObject:
   - component: {fileID: 6966879181974188438}
   - component: {fileID: 8066838578777213087}
   - component: {fileID: 27106545675781169}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Knife.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2688,7 +2688,7 @@ GameObject:
   - component: {fileID: 7563203210197011990}
   - component: {fileID: 5537741975774176752}
   - component: {fileID: 6652370439611466121}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TriggerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2790,7 +2790,7 @@ GameObject:
   - component: {fileID: 3923614285075127219}
   - component: {fileID: 8377440372353977527}
   - component: {fileID: 4332793483772880899}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerBackGround
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2865,7 +2865,7 @@ GameObject:
   - component: {fileID: 1206870576561735439}
   - component: {fileID: 1604880041147419938}
   - component: {fileID: 6898556275649832937}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: kitchencounter_straight_decorated
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2955,7 +2955,7 @@ GameObject:
   - component: {fileID: 5141442947995155060}
   - component: {fileID: 237772365590561702}
   - component: {fileID: 8915790078320400719}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerTick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3031,7 +3031,7 @@ GameObject:
   - component: {fileID: 3596512224645475739}
   - component: {fileID: 1164607987440082968}
   - component: {fileID: 3163749146847870660}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimerCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3133,7 +3133,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4370134666661314306}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Knife 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3166,7 +3166,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5506538985075316627}
   - component: {fileID: 7491673287056796209}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CutStation2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3228,7 +3228,7 @@ GameObject:
   - component: {fileID: 3462792179020084942}
   - component: {fileID: 2884979421862240538}
   - component: {fileID: 8852975583739811760}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: StartFilled1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3472,6 +3472,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CuttingSetion 1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d057ec5574e71894f813bd9abed88f47, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2668579479181016555, guid: d057ec5574e71894f813bd9abed88f47, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -3574,6 +3578,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d057ec5574e71894f813bd9abed88f47, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3170444270131039904}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d057ec5574e71894f813bd9abed88f47, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -6995099968491081160}
   m_SourcePrefab: {fileID: 100100000, guid: d057ec5574e71894f813bd9abed88f47, type: 3}
 --- !u!4 &2761886734534171372 stripped
 Transform:
@@ -3606,3 +3613,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.0580654, y: 1.0997878, z: 1.9807415}
   m_Center: {x: -13.485673, y: 0.51194054, z: 2.9905777}
+--- !u!114 &-6995099968491081160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3251565904868507734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4368198907769253118}
   - component: {fileID: 1170032957287921473}
   - component: {fileID: 4746436919969058274}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Trigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119,13 +119,29 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8391222552659086748, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: -4683669308469848369, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 5146c47f09b4d1947907e42f3ba5d6fb, type: 2}
+    - target: {fileID: -4049095946228658522, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
       propertyPath: m_Name
       value: TomaStaion 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 932470606406765178, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -137,6 +153,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8577219921721320474}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1575801101079539039}
   m_SourcePrefab: {fileID: 100100000, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}
 --- !u!1 &470512333677774709 stripped
 GameObject:
@@ -164,6 +183,26 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 3.7575836, y: 1.8571949, z: 1.8582878}
   m_Center: {x: 0.98132396, y: 0.9086268, z: 0.056081057}
+--- !u!114 &1575801101079539039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 470512333677774709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!4 &994249701265874383 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9db4d4ff197389d42baecf86b556f4a8, type: 3}

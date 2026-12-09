@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2170629216791791571}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Planet 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 8800792762185705963}
   - component: {fileID: 2405462369236920737}
   - component: {fileID: 6427099244316731721}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Houseplant_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
