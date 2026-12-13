@@ -61,6 +61,37 @@ MonoBehaviour:
   itemType: 13
   AssemblyOffsetY: 0
   CanAssemble: 1
+--- !u!1 &5746814307970792757
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8068115676738439290}
+  m_Layer: 6
+  m_Name: WorkerTriger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8068115676738439290
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5746814307970792757}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -1.15}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2539648949134892647}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8989461957424255543
 GameObject:
   m_ObjectHideFlags: 0
@@ -248,9 +279,12 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 7881466077556996133, guid: 027f425dd25dde343979e622da854048, type: 3}
       insertIndex: 0
-      addedObject: {fileID: 1581669670986828702}
+      addedObject: {fileID: 8068115676738439290}
     - targetCorrespondingSourceObject: {fileID: 7881466077556996133, guid: 027f425dd25dde343979e622da854048, type: 3}
       insertIndex: 1
+      addedObject: {fileID: 1581669670986828702}
+    - targetCorrespondingSourceObject: {fileID: 7881466077556996133, guid: 027f425dd25dde343979e622da854048, type: 3}
+      insertIndex: 2
       addedObject: {fileID: 236476170046660877}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: -293203802875518696, guid: 027f425dd25dde343979e622da854048, type: 3}
