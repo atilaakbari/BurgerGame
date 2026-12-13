@@ -40,6 +40,7 @@ public class CustomerAI : MonoBehaviour
     private DeliveryStation deliveryStation;
 
     private RestaurantTable currentTable;
+    private TableSeat currentSeat;   // ← اضافه
 
     private bool goingToSeat;
     private bool waitingForTable;
@@ -399,24 +400,25 @@ public class CustomerAI : MonoBehaviour
 
         SetWalk(false);
 
-        if (
-            currentTable != null &&
-            !goingToSeat
-        )
+        // رسیدن به TablePoint → حالا برو روی Seat خودش
+        if (currentTable != null && !goingToSeat)
         {
             goingToSeat = true;
 
-            MoveTo(
-                currentTable.SeatPoint
-            );
+            Transform seatTarget = null;
+            if (currentSeat != null && currentSeat.seatPoint != null)
+                seatTarget = currentSeat.seatPoint;
+
+            if (seatTarget != null)
+                MoveTo(seatTarget);
+            else
+                MoveTo(currentTable.TablePoint); // fallback
 
             return;
         }
 
-        if (
-            currentTable != null &&
-            goingToSeat
-        )
+        // رسیدن به Seat → بشین و شروع به خوردن
+        if (currentTable != null && goingToSeat)
         {
             if (agent != null)
             {
@@ -425,21 +427,15 @@ public class CustomerAI : MonoBehaviour
                 agent.enabled = false;
             }
 
-            if (currentTable.SeatPoint != null)
-            {
-                transform.position =
-                    currentTable
-                        .SeatPoint
-                        .position;
+            Transform seat = currentSeat != null ? currentSeat.seatPoint : null;
 
-                transform.rotation =
-                    currentTable
-                        .SeatPoint
-                        .rotation;
+            if (seat != null)
+            {
+                transform.position = seat.position;
+                transform.rotation = seat.rotation;
             }
 
             BeginEating();
-
             return;
         }
 
@@ -771,32 +767,21 @@ public class CustomerAI : MonoBehaviour
         if (TableManager.Instance == null)
             return false;
 
-        RestaurantTable freeTable =
-            TableManager.Instance.GetFreeTable();
-
-        if (freeTable == null)
-            return false;
-
-        if (
-            !freeTable.AssignCustomer(
-                this
-            )
-        )
+        // Seat خالی رو از TableManager بگیر (Sequential / Random)
+        if (!TableManager.Instance.TryGetFreeSeat(
+                this,
+                out RestaurantTable freeTable,
+                out TableSeat freeSeat))
         {
             return false;
         }
 
         waitingForTable = false;
-
-        currentTable =
-            freeTable;
-
+        currentTable = freeTable;
+        currentSeat = freeSeat;
         goingToSeat = false;
 
-        MoveTo(
-            currentTable.TablePoint
-        );
-
+        MoveTo(currentTable.TablePoint);
         return true;
     }
 
@@ -805,27 +790,21 @@ public class CustomerAI : MonoBehaviour
         waitingForTable = true;
 
         currentTable = null;
-
+        currentSeat = null;
         goingToSeat = false;
 
         RestaurantTable busyTable = null;
 
-        if (
-            TableManager.Instance != null
-        )
+        if (TableManager.Instance != null)
         {
-            busyTable =
-                TableManager.Instance
-                    .GetNearestOccupiedTable(
-                        transform.position
-                    );
+            busyTable = TableManager.Instance.GetNearestOccupiedTable(
+                transform.position
+            );
         }
 
         if (busyTable != null)
         {
-            MoveToPosition(
-                busyTable.GetWaitPosition()
-            );
+            MoveToPosition(busyTable.GetWaitPosition());
         }
         else
         {
@@ -887,10 +866,10 @@ public class CustomerAI : MonoBehaviour
         if (currentTable == null)
             return;
 
-        currentTable.PlaceTray(
-            servedTray
-        );
+        // سینی روی TrayPoint همون Seat
+        currentTable.PlaceTray(servedTray, currentSeat);
     }
+
     private void UpdateEating()
     {
         if (!IsSitting())
@@ -921,18 +900,14 @@ public class CustomerAI : MonoBehaviour
         if (currentTable == null)
             return;
 
-        Debug.Log(
-            gameObject.name +
-            " finished eating!"
-        );
+        Debug.Log(gameObject.name + " finished eating!");
 
         ClearFoodFromTable();
 
-        // سفارش قبلی تمام شده؛
-        // وضعیت دریافت غذا هم ریست شود.
         burgerReceived = false;
         sodaReceived = false;
 
+        // پول روی MoneyPoint مشترک میز
         if (deliveryStation != null)
         {
             deliveryStation.SpawnEatingMoney(
@@ -941,25 +916,19 @@ public class CustomerAI : MonoBehaviour
             );
         }
 
-        RestaurantTable tableToLeave =
-            currentTable;
-
-        tableToLeave.ReleaseTable();
+        // فقط Seat خود این مشتری آزاد بشه (نه کل میز)
+        currentTable.ReleaseSeat(this);
 
         currentTable = null;
-
+        currentSeat = null;
         waitingForTable = false;
 
         if (queueManager != null)
         {
-            queueManager.RemoveCustomer(
-                this
-            );
+            queueManager.RemoveCustomer(this);
         }
 
-        StartCoroutine(
-            StandUpAndLeave()
-        );
+        StartCoroutine(StandUpAndLeave());
     }
 
     // =========================================================
@@ -1027,24 +996,25 @@ public class CustomerAI : MonoBehaviour
         IsLeaving = true;
 
         goingToSeat = false;
-
         waitingForTable = false;
 
+        // اگر هنوز Seat داشت، آزادش کن
+        if (currentTable != null)
+        {
+            currentTable.ReleaseSeat(this);
+            currentTable = null;
+            currentSeat = null;
+        }
+
         SetSit(false);
-
         SetCarry(false);
-
         SetWalk(true);
 
         PlaceAgentOnNavMesh();
 
-        if (
-            exitPoint == null &&
-            queueManager != null
-        )
+        if (exitPoint == null && queueManager != null)
         {
-            exitPoint =
-                queueManager.ExitPoint;
+            exitPoint = queueManager.ExitPoint;
         }
 
         if (exitPoint == null)
@@ -1055,13 +1025,10 @@ public class CustomerAI : MonoBehaviour
             );
 
             Destroy(gameObject);
-
             return;
         }
 
-        MoveTo(
-            exitPoint
-        );
+        MoveTo(exitPoint);
     }
 
     private void PlaceAgentOnNavMesh()

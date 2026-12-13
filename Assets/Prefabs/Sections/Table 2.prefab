@@ -189,6 +189,8 @@ Transform:
   - {fileID: 7881466077556996133}
   - {fileID: 5887470604618069931}
   - {fileID: 3360948197992004674}
+  - {fileID: 7653434993776694152}
+  - {fileID: 9035719340463527978}
   - {fileID: 7887037695846329471}
   - {fileID: 3832172507853573526}
   - {fileID: 3663336691353674174}
@@ -207,10 +209,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e7ab6b682f88c440a4bb4113a6bc4b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RestaurantTable
+  tableId: 1
+  seats:
+  - seatPoint: {fileID: 3360948197992004674}
+    trayPoint: {fileID: 3663336691353674174}
+    occupant: {fileID: 0}
+  - seatPoint: {fileID: 7653434993776694152}
+    trayPoint: {fileID: 9035719340463527978}
+    occupant: {fileID: 0}
   tablePoint: {fileID: 7887037695846329471}
-  seatPoint: {fileID: 3360948197992004674}
   waitPosition: {fileID: 3832172507853573526}
-  trayPoint: {fileID: 3663336691353674174}
   moneyPoint: {fileID: 8486275850022749819}
 --- !u!114 &7796404684153770740
 MonoBehaviour:
@@ -232,6 +240,37 @@ MonoBehaviour:
   m_IgnoreFromBuild: 0
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffff
+--- !u!1 &2495594300721618427
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7653434993776694152}
+  m_Layer: 6
+  m_Name: SeatPoint2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7653434993776694152
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2495594300721618427}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.07391294, y: -0.7032313, z: -0.07391251, w: 0.70323515}
+  m_LocalPosition: {x: 2.08, y: 0.85, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1309564160926017003}
+  m_LocalEulerAnglesHint: {x: -12, y: -90, z: 0}
 --- !u!1 &2560454131705413309
 GameObject:
   m_ObjectHideFlags: 0
@@ -332,7 +371,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3360948197992004674}
   m_Layer: 6
-  m_Name: SeatPoint
+  m_Name: SeatPoint1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -394,7 +433,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3663336691353674174}
   m_Layer: 6
-  m_Name: TrayPoint
+  m_Name: TrayPoint1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -623,3 +662,34 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1309564160926017003}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!1 &8107990372384127527
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9035719340463527978}
+  m_Layer: 6
+  m_Name: TrayPoint2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9035719340463527978
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8107990372384127527}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0.70710504, z: -0, w: 0.7071086}
+  m_LocalPosition: {x: 1.36, y: 1, z: -0.073000066}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1309564160926017003}
+  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}

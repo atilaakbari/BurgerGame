@@ -17,6 +17,6 @@ MonoBehaviour:
   wantsSoda: 0
   sodaPrice: 5
   eatingMoney: 15
-  eatingTime: 15
-  patienceTime: 150
+  eatingTime: 120
+  patienceTime: 315
   xpReward: 10
