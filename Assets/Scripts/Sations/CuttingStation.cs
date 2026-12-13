@@ -162,7 +162,7 @@ public class CuttingStation : MonoBehaviour
     private CuttingSlot GetActiveReadySlot(int index)
     {
         if (index < 0 || index >= slots.Length) return null;
-        return slots[index].IsReady ? slots[index] : null;
+        return slots[index].gameObject.activeInHierarchy && slots[index].IsReady ? slots[index] : null;
     }
 
     private CuttingSlot GetActiveEmptySlot()
@@ -285,6 +285,30 @@ public class CuttingStation : MonoBehaviour
             default:
                 return ItemType.None;
         }
+    }
+
+    public ItemType GetOutputType(ItemType input)
+    {
+        CuttingRecipe recipe = FindRecipe(input);
+        if (recipe == null || recipe.outputPrefab == null) return ItemType.None;
+
+        Item data = recipe.outputPrefab.GetComponent<Item>();
+        return data != null ? data.Type : ItemType.None;
+    }
+
+    // چند عدد از این خروجی روی تخته‌های فعال هست (آماده یا در حال برش)
+    public int CountOnBoards(ItemType output)
+    {
+        int count = 0;
+        if (slots == null) return 0;
+
+        foreach (CuttingSlot slot in slots)
+        {
+            if (slot != null && slot.gameObject.activeInHierarchy &&
+                slot.GetPendingOutputType() == output)
+                count += slot.PendingCount;
+        }
+        return count;
     }
 
     public bool TryPlaceItemFromWorker(GameObject inputItem)

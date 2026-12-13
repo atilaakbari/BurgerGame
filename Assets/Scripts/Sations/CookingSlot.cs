@@ -33,7 +33,8 @@ public class CookingSlot : MonoBehaviour
     public bool IsCooking => isCooking;
     public float Progress => currentProgress;
 
-    private void Start()
+    // Awake (نه Start) تا وضعیت بازیابی‌شده بعد از ارتقا پاک نشود
+    private void Awake()
     {
         ResetSlot();
     }

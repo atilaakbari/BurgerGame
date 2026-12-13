@@ -107,8 +107,9 @@ public class CutWorkerUpgrade : MonoBehaviour
     {
         if (!playerInside || !CanUpgradeSpeed()) return;
 
-        int cost = GetSpeedCost();
-        if (MoneyManager.Instance == null || !MoneyManager.Instance.TrySpend(cost))
+        UpgradeCost cost = GetSpeedCostData();
+
+        if (cost == null || !UpgradePayment.TryPay(cost))
         {
             FlashButton(speedButtonImage);
             return;

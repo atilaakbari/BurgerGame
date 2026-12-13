@@ -34,7 +34,8 @@ public class CuttingSlot : MonoBehaviour
     public float Progress => currentProgress;
     public int ReadyCount => readyOutputs.Count;
 
-    private void Start()
+    // Awake (نه Start) تا وضعیت بازیابی‌شده بعد از ارتقا پاک نشود
+    private void Awake()
     {
         ResetSlot();
     }
@@ -52,6 +53,22 @@ public class CuttingSlot : MonoBehaviour
         Item itemData = item.GetComponent<Item>();
         return itemData != null ? itemData.Type : ItemType.None;
     }
+
+    // خروجی‌ای که این تخته الان دارد یا در حال ساختنش است
+    public ItemType GetPendingOutputType()
+    {
+        if (IsReady) return GetReadyItemType();
+
+        if (!isCutting || currentRecipe == null || currentRecipe.outputPrefab == null)
+            return ItemType.None;
+
+        Item data = currentRecipe.outputPrefab.GetComponent<Item>();
+        return data != null ? data.Type : ItemType.None;
+    }
+
+    public int PendingCount =>
+        IsReady ? readyOutputs.Count :
+        isCutting && currentRecipe != null ? currentRecipe.outputCount : 0;
 
     public bool TryStartCutting(GameObject inputItem, CuttingStation.CuttingRecipe recipe)
     {

@@ -41,6 +41,10 @@ public class OrderManager : MonoBehaviour
         CustomerAI customer =
             queueManager.GetFirstCustomer();
 
+        // صف خالی است → کاری نکن (قبلاً اینجا خطا می‌داد)
+        if (customer == null)
+            return;
+
         BurgerOrder baseOrder;
 
         if (customer.IsVIP && vipOrders != null && vipOrders.Length > 0)

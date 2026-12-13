@@ -119,9 +119,9 @@ public class CookWorkerUpgrade : MonoBehaviour
         if (!playerInside || !CanUpgradeSpeed())
             return;
 
-        int cost = GetSpeedCost();
+        UpgradeCost cost = GetSpeedCostData();
 
-        if (MoneyManager.Instance == null || !MoneyManager.Instance.TrySpend(cost))
+        if (cost == null || !UpgradePayment.TryPay(cost))
         {
             FlashButton(speedButtonImage);
             return;

@@ -242,6 +242,19 @@ public class CookingStation : MonoBehaviour
         return count;
     }
 
+    // اسلات‌های فعالی که پتی دارند (در حال پخت یا آماده)
+    public int GetOccupiedSlotCount()
+    {
+        int count = 0;
+        if (pans == null) return 0;
+        foreach (var slot in pans)
+        {
+            if (slot != null && slot.gameObject.activeInHierarchy && !slot.IsEmpty)
+                count++;
+        }
+        return count;
+    }
+
     public bool TryPlaceRawPattyFromWorker(GameObject rawPatty)
     {
         if (rawPatty == null) return false;
