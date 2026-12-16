@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class OrderManager : MonoBehaviour
@@ -45,37 +46,22 @@ public class OrderManager : MonoBehaviour
         if (customer == null)
             return;
 
-        BurgerOrder baseOrder;
-
-        if (customer.IsVIP && vipOrders != null && vipOrders.Length > 0)
-            baseOrder = PickVipOrder();
-        else
-            baseOrder = PickOrder();
-
-        if (baseOrder == null)
-            return;
-
-        BurgerOrder runtimeOrder = Instantiate(baseOrder);
-        // ... همان wantsSoda ...
-        
-
-        if (customer == null)
-            return;
-
+        // مشتری‌ای که سفارش دارد دوباره سفارش نمی‌گیرد
         if (customer.CurrentOrder != null)
             return;
 
-        //BurgerOrder baseOrder =
-        //    PickOrder();
+        BurgerOrder baseOrder = customer.IsVIP
+            ? PickVipOrder()
+            : PickOrder();
 
         if (baseOrder == null)
+        {
+            Debug.LogWarning("هیچ سفارشِ بازی وجود ندارد؛ requiredZoneIds سفارش‌ها را چک کن");
             return;
+        }
 
-        //BurgerOrder runtimeOrder =
-        //    Instantiate(baseOrder);
-
-        runtimeOrder.name =
-            baseOrder.name + "_Runtime";
+        BurgerOrder runtimeOrder = Instantiate(baseOrder);
+        runtimeOrder.name = baseOrder.name + "_Runtime";
 
         runtimeOrder.wantsSoda = false;
 
@@ -103,85 +89,54 @@ public class OrderManager : MonoBehaviour
 
     private BurgerOrder PickOrder()
     {
-        if (
-            availableOrders == null ||
-            availableOrders.Length == 0
-        )
-        {
-            return null;
-        }
-
-        BurgerOrder fallback = null;
-        int validCount = 0;
-
-        for (
-            int i = 0;
-            i < availableOrders.Length;
-            i++
-        )
-        {
-            BurgerOrder order =
-                availableOrders[i];
-
-            if (order == null)
-                continue;
-
-            fallback = order;
-            validCount++;
-        }
-
-        if (validCount == 0)
-            return null;
-
-        if (validCount == 1)
-            return fallback;
-
-        BurgerOrder selected;
-        int guard = 0;
-
-        do
-        {
-            selected =
-                availableOrders[
-                    Random.Range(
-                        0,
-                        availableOrders.Length
-                    )
-                ];
-
-            guard++;
-
-        } while (
-            (
-                selected == null ||
-                selected == lastOrder
-            )
-            &&
-            guard < 16
-        );
-
-        if (selected == null)
-            selected = fallback;
-
-        lastOrder = selected;
-
-        return selected;
+        return PickFrom(availableOrders);
     }
 
     private BurgerOrder PickVipOrder()
     {
-        if (vipOrders == null || vipOrders.Length == 0)
-            return PickOrder();
-
-        BurgerOrder selected = null;
-        int guard = 0;
-
-        do
-        {
-            selected = vipOrders[Random.Range(0, vipOrders.Length)];
-            guard++;
-        } while (selected == null && guard < 8);
-
+        BurgerOrder selected = PickFrom(vipOrders);
         return selected != null ? selected : PickOrder();
+    }
+
+    // فقط از سفارش‌هایی که موادشان باز شده انتخاب می‌کند
+    private BurgerOrder PickFrom(BurgerOrder[] orders)
+    {
+        if (orders == null)
+            return null;
+
+        List<BurgerOrder> open = new List<BurgerOrder>();
+
+        foreach (BurgerOrder order in orders)
+        {
+            if (order != null && IsOrderUnlocked(order))
+                open.Add(order);
+        }
+
+        if (open.Count == 0)
+            return null;
+
+        // دو بار پشت سر هم یک سفارش نده
+        if (open.Count > 1)
+            open.Remove(lastOrder);
+
+        lastOrder = open[Random.Range(0, open.Count)];
+        return lastOrder;
+    }
+
+    private bool IsOrderUnlocked(BurgerOrder order)
+    {
+        if (order.requiredZoneIds == null)
+            return true;
+
+        foreach (string zoneId in order.requiredZoneIds)
+        {
+            if (string.IsNullOrEmpty(zoneId))
+                continue;
+
+            if (SaveManager.Instance == null || !SaveManager.Instance.IsZoneUnlocked(zoneId))
+                return false;
+        }
+
+        return true;
     }
 }

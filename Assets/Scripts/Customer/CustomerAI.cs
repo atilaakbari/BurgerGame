@@ -650,6 +650,11 @@ public class CustomerAI : MonoBehaviour
 
     public void ShowOrder()
     {
+        // تا سفارش مشخص نشده، تایمر صبر را شروع نکن
+        // (وگرنه زمان پیش‌فرض ۶۰ ثانیه جای patienceTime سفارش می‌ماند)
+        if (currentOrder == null)
+            return;
+
         if (orderUI != null)
             orderUI.SetActive(true);
 

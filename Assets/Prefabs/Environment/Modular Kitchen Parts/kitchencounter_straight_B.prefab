@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2560699804042803280}
   - component: {fileID: 910627068060031490}
   - component: {fileID: -1780856141448250762}
+  - component: {fileID: -5976980759575202291}
   m_Layer: 6
   m_Name: kitchencounter_straight_B
   m_TagString: Untagged
@@ -133,3 +134,19 @@ MonoBehaviour:
   m_IgnoreFromBuild: 0
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffff
+--- !u!208 &-5976980759575202291
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7580905032878182176}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.010000001, y: 0.0050000004, z: 0.010000001}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0.0050000004, z: 0}
+  m_TimeToStationary: 0.5

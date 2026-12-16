@@ -43,6 +43,7 @@ GameObject:
   - component: {fileID: 4380509628952591975}
   - component: {fileID: 8862695944602239393}
   - component: {fileID: 2557554715084052216}
+  - component: {fileID: 991169032391729414}
   m_Layer: 0
   m_Name: door_B
   m_TagString: Untagged
@@ -122,3 +123,19 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!208 &991169032391729414
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1360964790704449583}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.008, y: 0.014, z: 0.004}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: -0.008, y: 0.014, z: 0}
+  m_TimeToStationary: 0.5

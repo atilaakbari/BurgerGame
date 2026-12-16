@@ -14,6 +14,8 @@ public class DeliveryMoney : MonoBehaviour
     private MoneyType moneyType;
     private bool collected;
 
+    public int Amount => amount;
+
     public void Setup(int moneyAmount, DeliveryStation station)
     {
         amount = moneyAmount;

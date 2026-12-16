@@ -99,7 +99,7 @@ public class CookWorkerUpgrade : MonoBehaviour
     // =========================================================
     public void OnCapacityUpgradePressed()
     {
-        if (!playerInside || !CanUpgradeCapacity())
+        if (!playerInside || !IsWorkerOwned() || !CanUpgradeCapacity())
             return;
 
         UpgradeCost cost = GetCapacityCostData();
@@ -116,7 +116,7 @@ public class CookWorkerUpgrade : MonoBehaviour
     }
     public void OnSpeedUpgradePressed()
     {
-        if (!playerInside || !CanUpgradeSpeed())
+        if (!playerInside || !IsWorkerOwned() || !CanUpgradeSpeed())
             return;
 
         UpgradeCost cost = GetSpeedCostData();
@@ -150,6 +150,12 @@ public class CookWorkerUpgrade : MonoBehaviour
 
         float value = speedLevels[Mathf.Clamp(speedLevelIndex, 0, speedLevels.Length - 1)];
         worker.UpgradeSpeed(value);
+    }
+
+    // کارگر باز شده؟ (آبجکتش روشن است)
+    private bool IsWorkerOwned()
+    {
+        return worker != null && worker.gameObject.activeInHierarchy;
     }
 
     private bool CanUpgradeCapacity()
@@ -206,7 +212,7 @@ public class CookWorkerUpgrade : MonoBehaviour
         bool canCap = CanUpgradeCapacity();
 
         if (capacityButton != null)
-            capacityButton.SetActive(canCap);
+            capacityButton.SetActive(canCap && IsWorkerOwned());
 
         if (capacityCostText != null)
             capacityCostText.text = canCap ? GetCapacityCost().ToString("N0") : "MAX";
@@ -218,7 +224,7 @@ public class CookWorkerUpgrade : MonoBehaviour
         bool canSpd = CanUpgradeSpeed();
 
         if (speedButton != null)
-            speedButton.SetActive(canSpd);
+            speedButton.SetActive(canSpd && IsWorkerOwned());
 
         if (speedCostText != null)
             speedCostText.text = canSpd ? GetSpeedCost().ToString("N0") : "MAX";

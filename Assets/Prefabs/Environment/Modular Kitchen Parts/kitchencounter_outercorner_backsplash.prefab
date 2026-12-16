@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2362608805996115979}
   - component: {fileID: 1392151903363102309}
   - component: {fileID: 7284164454289070050}
+  - component: {fileID: 743153917827490110}
   m_Layer: 6
   m_Name: kitchencounter_outercorner_backsplash
   m_TagString: Untagged
@@ -133,3 +134,19 @@ MonoBehaviour:
   m_IgnoreFromBuild: 0
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffff
+--- !u!208 &743153917827490110
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1860584293478958961}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.010000001, y: 0.006, z: 0.010000001}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0.006, z: 0}
+  m_TimeToStationary: 0.5

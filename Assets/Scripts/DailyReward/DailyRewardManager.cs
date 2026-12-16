@@ -102,9 +102,9 @@ public class DailyRewardManager : MonoBehaviour
         if (reward.money > 0 && MoneyManager.Instance != null)
             MoneyManager.Instance.AddMoney(reward.money);
 
-        // جم — وقتی سیستم جم آماده شد:
-        // if (reward.gems > 0 && GemManager.Instance != null)
-        //     GemManager.Instance.AddGems(reward.gems);
+        // جم
+        if (reward.gems > 0 && GemManager.Instance != null)
+            GemManager.Instance.AddGems(reward.gems);
 
         // امروز ادعا شد
         SaveManager.Instance.SetLastDailyRewardDate(TodayKey());

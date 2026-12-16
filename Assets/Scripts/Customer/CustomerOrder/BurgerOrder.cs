@@ -24,6 +24,10 @@ public class BurgerOrder : ScriptableObject
     [Tooltip("حداکثر زمان انتظار این سفارش (ثانیه). سفارش پیچیده‌تر = عدد بزرگ‌تر")]
     public float patienceTime = 60f;
 
+    [Header("قفل")]
+    [Tooltip("zoneId زون‌هایی که باید باز شده باشند تا این سفارش داده شود (خالی = از اول باز)")]
+    public string[] requiredZoneIds;
+
     [Header("XP")]
     public int xpReward = 15;
 }

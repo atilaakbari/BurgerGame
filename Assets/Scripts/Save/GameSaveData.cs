@@ -26,6 +26,7 @@ public class GameSaveData
         if (zones == null) zones = new List<ZoneSaveEntry>();
         if (moneyPiles == null) moneyPiles = new List<MoneyPileEntry>();
         if (achievements == null) achievements = new List<AchievementSaveEntry>();
+        if (tutorialsDone == null) tutorialsDone = new List<string>();
         if (totalBurgersDelivered < 0) totalBurgersDelivered = 0;
     }
 
@@ -39,6 +40,8 @@ public class GameSaveData
     public int dailyRewardDayIndex = 0;     // 0..6 = روز بعدی که باید بگیرد
 
     public string lastFreeWheelDate = ""; // yyyy-MM-dd
+
+    public List<string> tutorialsDone = new List<string>(); // آموزش‌هایی که دیده شده
 
     public string lastMoneyBoostDate = ""; // yyyy-MM-dd
     public string lastMoneyPackDate = "";

@@ -111,7 +111,8 @@ public class OfflineEarningsManager : MonoBehaviour
     {
         if (pause)
         {
-            SaveLogoutTime();
+            SaveLogoutTimeIfChecked();
+            checkedThisSession = false; // بعد از برگشت دوباره حساب شود
             return;
         }
 
@@ -125,13 +126,21 @@ public class OfflineEarningsManager : MonoBehaviour
 
     private void OnApplicationQuit()
     {
-        SaveLogoutTime();
+        SaveLogoutTimeIfChecked();
     }
 
     // بعضی ادیتورها Quit را درست نمی‌فرستند
     private void OnDestroy()
     {
         if (Instance == this)
+            SaveLogoutTimeIfChecked();
+    }
+
+    // اگر هنوز درآمد قبلی حساب نشده (مثلاً پنجره‌ی جایزه باز است) زمان قبلی را پاک نکن
+    private void SaveLogoutTimeIfChecked()
+    {
+        if (checkedThisSession ||
+            (SaveManager.Instance != null && string.IsNullOrEmpty(SaveManager.Instance.GetLastLogoutUtc())))
             SaveLogoutTime();
     }
 
@@ -146,6 +155,7 @@ public class OfflineEarningsManager : MonoBehaviour
 
         string utc = DateTime.UtcNow.ToString("o");
         SaveManager.Instance.SetLastLogoutUtc(utc);
+        SaveManager.Instance.SaveImmediately(); // موقع خروج منتظر تأخیر نمان
 
         if (logDebug)
             Debug.Log("[Offline] saved logout: " + utc);

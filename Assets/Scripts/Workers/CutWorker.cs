@@ -61,7 +61,8 @@ public class CutWorker : WorkerBase
     // چند برش دیگر از این ماده لازم است؟ (کانتر + تخته‌ها + دست خودم)
     private int Deficit(IngredientSource source)
     {
-        if (source == null || source.spawner == null)
+        // منبع قفل (آبجکت خاموش) یعنی این ماده هنوز باز نشده
+        if (source == null || source.spawner == null || !source.spawner.gameObject.activeInHierarchy)
             return 0;
 
         ItemType output = cuttingStation.GetOutputType(source.type);

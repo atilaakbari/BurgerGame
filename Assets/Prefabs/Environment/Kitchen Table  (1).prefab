@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1310650284862014693}
   - component: {fileID: 5041890376819513207}
   - component: {fileID: 4216192677777446783}
+  - component: {fileID: 124444024063044126}
   m_Layer: 6
   m_Name: kitchentable_B_large
   m_TagString: Untagged
@@ -112,6 +113,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.03, y: 0.010037519, z: 0.02}
   m_Center: {x: 0, y: 0.004981241, z: -0.000000006519258}
+--- !u!208 &124444024063044126
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2643269093836262205}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.015000001, y: 0.0050000004, z: 0.010000001}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0.0050000004, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &3763439996111868992
 GameObject:
   m_ObjectHideFlags: 0

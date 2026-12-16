@@ -107,8 +107,10 @@ public class LuckyWheelManager : MonoBehaviour
                 SaveManager.Instance.SetLastFreeWheelDate(DateTime.Now.ToString("yyyy-MM-dd"));
         }
 
-        // زاویه نهایی رندوم (نه ایندکس از پیش)
-        float randomZ = UnityEngine.Random.Range(0f, 360f);
+        // خانه بر اساس weight انتخاب می‌شود، بعد زاویه‌ای داخل همان خانه
+        float sliceSize = 360f / slices.Length;
+        float pointer = (PickWeightedIndex() + UnityEngine.Random.Range(0.1f, 0.9f)) * sliceSize;
+        float randomZ = 360f - pointer;
         StartCoroutine(SpinRoutine(randomZ, free));
     }
 

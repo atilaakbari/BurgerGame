@@ -2,38 +2,38 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-// این اسکریپت رو روی همون Floor Decal (عکس زمینی با آیکون پول و متن قیمت) بذار.
-// یه Collider با Is Trigger = true هم لازم داره که اندازه‌ی همون محدوده باشه.
 public class UnlockZone : MonoBehaviour
 {
-    [Header("شناسه‌ی یکتا (حتماً برای هر Zone فرق کنه - مثلاً \"Zone_TableArea2\")")]
+    [Header("شناسه‌ی یکتا")]
     [SerializeField] private string zoneId;
+
+    [Header("پیش‌نیازها")]
+    [Tooltip("برای باز شدن این زون، همه‌ی این زون‌ها باید باز شده باشند. خالی یعنی بدون پیش‌نیاز.")]
+    [SerializeField] private string[] requiredZoneIds;
 
     [Header("Cost")]
     [SerializeField] private int totalCost = 500;
 
-    [Header("چقدر طول بکشه تا کامل باز شه (اگه پول کافی پیوسته موجود باشه)")]
+    [Header("مدت باز شدن")]
     [SerializeField] private float unlockDuration = 2.5f;
 
-    [Header("UI (روی همون دکل زمینی)")]
+    [Header("UI")]
     [SerializeField] private TextMeshProUGUI costText;
-    [SerializeField] private Image progressFill; // اختیاری
+    [SerializeField] private Image progressFill;
 
-    [Header("چیزی که باز می‌شه (دستگاه/مکان جدید - از اول باید غیرفعال باشه)")]
+    [Header("چیزهایی که بعد از باز شدن فعال می‌شوند")]
     [SerializeField] private GameObject[] objectsToReveal;
 
-    [Header("چیزی که ناپدید می‌شه (خودِ این دکل + آیکون پول)")]
+    [Header("چیزهایی که بعد از باز شدن غیرفعال می‌شوند")]
     [SerializeField] private GameObject[] objectsToHide;
 
     [Header("Effect")]
     [SerializeField] private ParticleSystem unlockEffect;
     [SerializeField] private AudioSource unlockSound;
 
-    [Header("Gem reward on unlock")]
-    [SerializeField] private int gemReward = 0;
+    [Header("Gem reward")]
+    [SerializeField] private int gemReward;
 
-
-    [Space]
     [SerializeField] private int xp;
 
     private int remainingCost;
@@ -41,12 +41,18 @@ public class UnlockZone : MonoBehaviour
     private float accumulator;
     private bool playerInside;
     private bool unlocked;
+    private bool requirementsAreValid = true;
+
+    public bool HasAllRequirements => HasAllRequiredZones();
 
     private void Start()
     {
-        if (SaveManager.Instance != null && SaveManager.Instance.IsZoneUnlocked(zoneId))
+        ValidateRequirements();
+
+        if (SaveManager.Instance != null &&
+            SaveManager.Instance.IsZoneUnlocked(zoneId))
         {
-            ApplyUnlockedVisualsInstant();
+            ApplyUnlockedVisuals();
             return;
         }
 
@@ -54,14 +60,16 @@ public class UnlockZone : MonoBehaviour
             ? SaveManager.Instance.GetZoneRemainingCost(zoneId, totalCost)
             : totalCost;
 
-        unlockRate = unlockDuration > 0f ? totalCost / unlockDuration : totalCost;
+        unlockRate = unlockDuration > 0f
+            ? totalCost / unlockDuration
+            : totalCost;
 
         UpdateUI();
     }
 
     private void Update()
     {
-        if (unlocked || !playerInside)
+        if (unlocked || !playerInside || !HasAllRequiredZones())
             return;
 
         TryDeductMoney();
@@ -69,10 +77,8 @@ public class UnlockZone : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (!other.CompareTag("Player"))
-            return;
-
-        playerInside = true;
+        if (other.CompareTag("Player"))
+            playerInside = true;
     }
 
     private void OnTriggerExit(Collider other)
@@ -82,6 +88,44 @@ public class UnlockZone : MonoBehaviour
 
         playerInside = false;
         accumulator = 0f;
+    }
+
+    private void ValidateRequirements()
+    {
+        if (requiredZoneIds == null)
+            return;
+
+        foreach (string requiredZoneId in requiredZoneIds)
+        {
+            if (string.IsNullOrWhiteSpace(requiredZoneId))
+            {
+                requirementsAreValid = false;
+                Debug.LogError(
+                    $"UnlockZone '{name}' has an empty prerequisite zone ID.",
+                    this
+                );
+            }
+        }
+    }
+
+    private bool HasAllRequiredZones()
+    {
+        if (!requirementsAreValid)
+            return false;
+
+        if (requiredZoneIds == null || requiredZoneIds.Length == 0)
+            return true;
+
+        if (SaveManager.Instance == null)
+            return false;
+
+        foreach (string requiredZoneId in requiredZoneIds)
+        {
+            if (!SaveManager.Instance.IsZoneUnlocked(requiredZoneId))
+                return false;
+        }
+
+        return true;
     }
 
     private void TryDeductMoney()
@@ -123,14 +167,17 @@ public class UnlockZone : MonoBehaviour
             costText.text = remainingCost.ToString();
 
         if (progressFill != null && totalCost > 0)
-            progressFill.fillAmount = 1f - ((float)remainingCost / totalCost);
+            progressFill.fillAmount =
+                1f - (float)remainingCost / totalCost;
     }
 
     private void Unlock()
     {
-        unlocked = true;
+        if (!HasAllRequiredZones())
+            return;
 
-        ApplyUnlockedVisualsInstant();
+        unlocked = true;
+        ApplyUnlockedVisuals();
 
         if (unlockEffect != null)
             unlockEffect.Play();
@@ -140,29 +187,34 @@ public class UnlockZone : MonoBehaviour
 
         if (SaveManager.Instance != null)
             SaveManager.Instance.MarkZoneUnlocked(zoneId);
-        
+
         if (gemReward > 0 && GemManager.Instance != null)
             GemManager.Instance.AddGems(gemReward);
 
-        // XP برای تحویل موفق برگر
-    if (XPManager.Instance != null)
-        XPManager.Instance.AddXP(xp);   // مقدار رو خودت عوض کن
+        if (XPManager.Instance != null)
+            XPManager.Instance.AddXP(xp);
     }
 
-    private void ApplyUnlockedVisualsInstant()
+    private void ApplyUnlockedVisuals()
     {
         unlocked = true;
 
-        foreach (GameObject obj in objectsToHide)
+        if (objectsToHide != null)
         {
-            if (obj != null)
-                obj.SetActive(false);
+            foreach (GameObject obj in objectsToHide)
+            {
+                if (obj != null)
+                    obj.SetActive(false);
+            }
         }
 
-        foreach (GameObject obj in objectsToReveal)
+        if (objectsToReveal != null)
         {
-            if (obj != null)
-                obj.SetActive(true);
+            foreach (GameObject obj in objectsToReveal)
+            {
+                if (obj != null)
+                    obj.SetActive(true);
+            }
         }
     }
 }

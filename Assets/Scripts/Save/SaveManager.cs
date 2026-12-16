@@ -181,6 +181,26 @@ public class SaveManager : MonoBehaviour
         return null;
     }
 
+    // ==========================================================
+    // Tutorial
+    // ==========================================================
+    public bool IsTutorialDone(string id)
+    {
+        return Data != null && Data.tutorialsDone != null && Data.tutorialsDone.Contains(id);
+    }
+
+    public void MarkTutorialDone(string id)
+    {
+        if (Data == null) return;
+        Data.EnsureLists();
+
+        if (!Data.tutorialsDone.Contains(id))
+        {
+            Data.tutorialsDone.Add(id);
+            RequestSave();
+        }
+    }
+
     public bool IsZoneUnlocked(string zoneId)
     {
         ZoneSaveEntry entry = FindZone(zoneId);

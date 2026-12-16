@@ -150,7 +150,8 @@ public class LuckyWheelUI : MonoBehaviour
         }
 
         float startZ = wheelRotator.localEulerAngles.z;
-        float endZ = startZ - (fullRotations * 360f) - (landingZ % 360f);
+        // چرخ دقیقاً روی زاویه‌ی landingZ بایستد، از هر جایی که شروع کرده
+        float endZ = startZ - (fullRotations * 360f) - Mathf.Repeat(startZ - landingZ, 360f);
 
         float t = 0f;
         while (t < duration)

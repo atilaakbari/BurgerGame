@@ -40,6 +40,10 @@ public class DailyMissionManager : MonoBehaviour
     [SerializeField] private int missionsPerDay = 3;
     [SerializeField] private bool avoidSameTypeInOneDay = true;
 
+    [Header("قفل")]
+    [Tooltip("تا این زون باز نشده، مأموریت نوشابه داده نمی‌شود")]
+    [SerializeField] private string sodaZoneId = "Zone_SodaStation";
+
     [Header("Debug")]
     [SerializeField] private bool logDebug = true;
 
@@ -168,7 +172,7 @@ public class DailyMissionManager : MonoBehaviour
         var bag = new List<MissionDefinition>();
         foreach (var m in missionPool)
         {
-            if (m != null && !string.IsNullOrEmpty(m.id) && m.targetAmount > 0)
+            if (m != null && !string.IsNullOrEmpty(m.id) && m.targetAmount > 0 && IsAvailable(m))
                 bag.Add(m);
         }
 
@@ -213,6 +217,14 @@ public class DailyMissionManager : MonoBehaviour
         }
 
         return result;
+    }
+
+    private bool IsAvailable(MissionDefinition m)
+    {
+        if (m.type != MissionObjectiveType.DeliverSodas || string.IsNullOrEmpty(sodaZoneId))
+            return true;
+
+        return SaveManager.Instance != null && SaveManager.Instance.IsZoneUnlocked(sodaZoneId);
     }
 
     private MissionDefinition PickWeighted(List<MissionDefinition> list)

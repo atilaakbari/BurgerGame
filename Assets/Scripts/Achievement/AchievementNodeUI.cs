@@ -28,10 +28,10 @@ public class AchievementNodeUI : MonoBehaviour
         if (data == null) return;
 
         bool unlocked = AchievementManager.Instance != null &&
-                        AchievementManager.Instance.IsUnlocked(data.id);
+                        AchievementManager.Instance.IsUnlocked(data);
 
         int progress = AchievementManager.Instance != null
-            ? AchievementManager.Instance.GetProgress(data.id)
+            ? AchievementManager.Instance.GetProgress(data)
             : 0;
 
         if (iconImage != null)

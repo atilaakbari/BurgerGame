@@ -12,3 +12,7 @@ MemoryCaptures/
 *.sln
 *.user
 *.userprefs
+
+# فایل‌های موقت بیلد و کلید امضا
+.utmp/
+*.keystore

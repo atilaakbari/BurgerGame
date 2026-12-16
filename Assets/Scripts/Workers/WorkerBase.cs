@@ -50,13 +50,6 @@ public abstract class WorkerBase : MonoBehaviour
             agent.speed = moveSpeed;
             agent.stoppingDistance = stoppingDistance;
             agent.autoBraking = true;
-        }
-
-        if (agent != null)
-        {
-            agent.speed = moveSpeed;
-            agent.stoppingDistance = stoppingDistance;
-            agent.autoBraking = true;
 
             // کارگرها از میان هم رد شوند تا روبه‌روی هم گیر نکنند
             agent.obstacleAvoidanceType = ObstacleAvoidanceType.NoObstacleAvoidance;

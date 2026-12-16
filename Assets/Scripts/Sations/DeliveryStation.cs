@@ -789,9 +789,8 @@ public class DeliveryStation : MonoBehaviour
             return;
         }
 
-        int billsToAdd = totalValue / MoneyBillValue;
-        if (billsToAdd <= 0)
-            return;
+        // باقی‌مانده هم گم نشود: آخرین اسکناس ارزشش کمتر است
+        int billsToAdd = (totalValue + MoneyBillValue - 1) / MoneyBillValue;
 
         // پول‌های null را از لیست پاک کن
         for (int i = spawnedMoney.Count - 1; i >= 0; i--)
@@ -840,7 +839,7 @@ public class DeliveryStation : MonoBehaviour
                 continue;
             }
 
-            money.Setup(MoneyBillValue, this);
+            money.Setup(Mathf.Min(MoneyBillValue, totalValue - i * MoneyBillValue), this);
             spawnedMoney.Add(moneyObject);
         }
 
@@ -876,11 +875,26 @@ public class DeliveryStation : MonoBehaviour
         if (SaveManager.Instance == null)
             return;
 
+        // پول تحویل + پول میزها با هم سیو می‌شوند
         SaveManager.Instance.SetStationMoneyPile(
             stationId,
-            spawnedMoney.Count *
-            MoneyBillValue
+            SumMoney(spawnedMoney) + SumMoney(spawnedEatingMoney)
         );
+    }
+
+    private int SumMoney(List<GameObject> pile)
+    {
+        int total = 0;
+
+        foreach (GameObject bill in pile)
+        {
+            DeliveryMoney money = bill != null ? bill.GetComponent<DeliveryMoney>() : null;
+
+            if (money != null)
+                total += money.Amount;
+        }
+
+        return total;
     }
 
     // =========================================================
@@ -944,7 +958,7 @@ public class DeliveryStation : MonoBehaviour
             order.eatingMoney;
 
         int moneyCount =
-            eatingMoney /
+            (eatingMoney + MoneyBillValue - 1) /
             MoneyBillValue;
 
         if (!eatingMoneyByTable.TryGetValue(
@@ -999,7 +1013,7 @@ public class DeliveryStation : MonoBehaviour
                 tableMoney.Count;
 
             int globalIndex =
-                existingMoneyCount + i;
+                existingMoneyCount;
 
             int layer =
                 globalIndex /
@@ -1078,12 +1092,8 @@ public class DeliveryStation : MonoBehaviour
             }
 
             money.SetupEatingMoney(
-                MoneyBillValue,
+                Mathf.Min(MoneyBillValue, eatingMoney - i * MoneyBillValue),
                 this
-            );
-
-            spawnedEatingMoney.Add(
-                moneyObject
             );
 
             spawnedEatingMoney.Add(
@@ -1096,6 +1106,7 @@ public class DeliveryStation : MonoBehaviour
         }
 
         waitingForEatingMoney = true;
+        SyncMoneyPileToSave();
 
         Debug.Log(
             "Spawned " +
@@ -1170,6 +1181,8 @@ public class DeliveryStation : MonoBehaviour
             waitingForEatingMoney = false;
             eatingCustomer = null;
         }
+
+        SyncMoneyPileToSave();
     }
 
     // =========================================================

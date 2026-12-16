@@ -220,6 +220,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -2343198878577800713, guid: c637331e862b8af4ca12a9fb66670d90, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8458846228354003583}
+    - targetCorrespondingSourceObject: {fileID: -2343198878577800713, guid: c637331e862b8af4ca12a9fb66670d90, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6383542307286394499}
   m_SourcePrefab: {fileID: 3150474306388093854, guid: c637331e862b8af4ca12a9fb66670d90, type: 3}
 --- !u!4 &1371784984968482285 stripped
 Transform:
@@ -252,3 +255,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.2924893, y: 2.812261, z: 1.0843401}
   m_Center: {x: 0.06561273, y: -0.14740443, z: 0.23846486}
+--- !u!208 &6383542307286394499
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6055495258945508238}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.646, y: 1.406, z: 0.54200006}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0.066, y: -0.147, z: 0.238}
+  m_TimeToStationary: 0.5

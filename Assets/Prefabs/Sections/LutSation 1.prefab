@@ -190,7 +190,34 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
       insertIndex: -1
       addedObject: {fileID: -8583653240627355008}
+    - targetCorrespondingSourceObject: {fileID: -8391222552659086748, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7215351437796919646}
+    - targetCorrespondingSourceObject: {fileID: -5967309422615202265, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3936534403656853737}
   m_SourcePrefab: {fileID: 100100000, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+--- !u!1 &788050356833213833 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5967309422615202265, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+  m_PrefabInstance: {fileID: 2864408305953156014}
+  m_PrefabAsset: {fileID: 0}
+--- !u!208 &3936534403656853737
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 788050356833213833}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.001, y: 0.00001, z: 0.00001}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &2326906701069503557 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
@@ -242,3 +269,24 @@ MonoBehaviour:
   m_IgnoreFromBuild: 0
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffff
+--- !u!1 &3191943422571583946 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8391222552659086748, guid: e1663d505f5a76745b75b593fa9eea9e, type: 3}
+  m_PrefabInstance: {fileID: 2864408305953156014}
+  m_PrefabAsset: {fileID: 0}
+--- !u!208 &7215351437796919646
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3191943422571583946}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.010000001, y: 0.0050000004, z: 0.003}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: -0.002}
+  m_TimeToStationary: 0.5

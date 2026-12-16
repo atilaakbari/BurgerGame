@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8360802967830652007}
   - component: {fileID: 1860926679527825900}
   - component: {fileID: 5098845648087244438}
+  - component: {fileID: 8018065471376308751}
   m_Layer: 6
   m_Name: kitchencounter_sink
   m_TagString: Untagged
@@ -133,3 +134,19 @@ MonoBehaviour:
   m_IgnoreFromBuild: 0
   m_ApplyToChildren: 1
   m_AffectedAgents: ffffffff
+--- !u!208 &8018065471376308751
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8977312354577142505}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.010000001, y: 0.009000001, z: 0.010000001}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0.009000001, z: 0}
+  m_TimeToStationary: 0.5

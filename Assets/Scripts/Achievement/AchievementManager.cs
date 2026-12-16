@@ -174,7 +174,7 @@ public class AchievementManager : MonoBehaviour
 
     private void TryProgressAndUnlock(AchievementInfo a, int currentValue, bool canUnlockNow)
     {
-        string key = a.id.ToString();
+        string key = KeyOf(a);
         bool already = SaveManager.Instance.IsAchievementUnlocked(key);
         int progress = Mathf.Min(currentValue, a.targetValue);
 
@@ -197,7 +197,7 @@ public class AchievementManager : MonoBehaviour
 
     private void Unlock(AchievementInfo a)
     {
-        string key = a.id.ToString();
+        string key = KeyOf(a);
         if (SaveManager.Instance.IsAchievementUnlocked(key))
             return;
 
@@ -208,7 +208,7 @@ public class AchievementManager : MonoBehaviour
 
         if (logDebug) Debug.Log("ACHIEVEMENT UNLOCKED: " + a.title);
 
-        OnUnlocked?.Invoke(a.id.ToString(), a.title, a.description, a.icon, a.targetValue, a.targetValue);
+        OnUnlocked?.Invoke(KeyOf(a), a.title, a.description, a.icon, a.targetValue, a.targetValue);
     }
 
     private bool IsBurger(AchievementId id) =>
@@ -320,7 +320,7 @@ public class AchievementManager : MonoBehaviour
             foreach (var a in achievements)
             {
                 if (a == null) continue;
-                SaveManager.Instance.SetAchievementState(a.id.ToString(), false, 0);
+                SaveManager.Instance.SetAchievementState(KeyOf(a), false, 0);
             }
         }
 
@@ -380,7 +380,7 @@ public class AchievementManager : MonoBehaviour
         foreach (var a in achievements)
         {
             if (a == null || !filter(a.id)) continue;
-            SaveManager.Instance.SetAchievementState(a.id.ToString(), false, 0);
+            SaveManager.Instance.SetAchievementState(KeyOf(a), false, 0);
         }
     }
 
@@ -397,6 +397,32 @@ public class AchievementManager : MonoBehaviour
 
         list.Sort((x, y) => x.chainOrder.CompareTo(y.chainOrder));
         return list;
+    }
+
+    // اگر چند دستاورد id یکسان دارند، هرکدام جدا سیو می‌شود
+    private string KeyOf(AchievementInfo a)
+    {
+        foreach (var other in achievements)
+        {
+            if (other == a) break;
+
+            if (other != null && other.id == a.id)
+                return a.id + "_" + a.targetValue + "_" + a.chainOrder;
+        }
+
+        return a.id.ToString();
+    }
+
+    public bool IsUnlocked(AchievementInfo a)
+    {
+        return a != null && SaveManager.Instance != null &&
+               SaveManager.Instance.IsAchievementUnlocked(KeyOf(a));
+    }
+
+    public int GetProgress(AchievementInfo a)
+    {
+        if (a == null || SaveManager.Instance == null) return 0;
+        return SaveManager.Instance.GetAchievementProgress(KeyOf(a));
     }
 
     public bool IsUnlocked(AchievementId id)
